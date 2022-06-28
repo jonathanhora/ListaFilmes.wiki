@@ -6,6 +6,8 @@ A lista de filmes é obtida através da API do [TheMovieDB](https://api.themovie
 
 Utilizamos o Fetch do Ajax para realizar a consulta na API informada.
 
+[https://jonathanhora.github.io/ListaFilmes/](https://jonathanhora.github.io/ListaFilmes/)
+
 ### Listagem:
 
 ![image](https://user-images.githubusercontent.com/65188908/176059740-5ccd842c-0005-4c0c-800f-cd3640803243.png)
